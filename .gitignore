@@ -1,5 +1,6 @@
 # Go build outputs
 /img-label-tui
+/bin/
 *.exe
 *.exe~
 *.dll

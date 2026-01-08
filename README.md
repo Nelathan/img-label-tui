@@ -22,7 +22,12 @@ Label lookup rules:
 
 Run it in the directory that contains your images:
 
-- `./img-label-tui`
+- Build (recommended):
+	- `go build -o bin/img-label-tui ./cmd/img-label-tui`
+	- `./bin/img-label-tui`
+- Or run without building:
+	- `go run ./cmd/img-label-tui`
+	- (shim) `go run .`
 
 ## Key bindings
 
